@@ -427,7 +427,7 @@ document.addEventListener('DOMContentLoaded', function() {
           "authorName": getVal('input-authorName'),
           "templateLabel": "Template by",
           "templateAuthor": "Rainier Pearson Saputra",
-          "templateLink": "https://rainier-ps.github.io/",
+          "templateLink": "https://rainier-ps.pages.dev/",
           "repoLabel": "Open Repository",
           "repoLink": "https://github.com/Rainier-PS/Invitation-Template"
         }

@@ -101,7 +101,7 @@
     "footer": {
         "text": "Warning: May contain bugs, memes, and spontaneous refactors.",
         "branding": {
-            "link": "https://rainier-ps.github.io/",
+            "link": "https://rainier-ps.pages.dev/",
             "logoUrl": "https://raw.githubusercontent.com/Rainier-PS/rainier-ps.github.io/main/images/site/Rainier%20Logo-Primary.svg",
             "logoAlt": "Logo"
         },
@@ -111,7 +111,7 @@
             "authorName": "Sleep-Deprived Developers",
             "templateLabel": "Template by",
             "templateAuthor": "Rainier Pearson Saputra",
-            "templateLink": "https://rainier-ps.github.io/",
+            "templateLink": "https://rainier-ps.pages.dev/",
             "repoLabel": "Yes, This Is Open Source",
             "repoLink": "https://github.com/Rainier-PS/Invitation-Template"
         }
